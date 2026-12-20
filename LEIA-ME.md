@@ -1,4 +1,4 @@
-# RoyVoiceStudioFy
+# RoiVoiceStudioFy
 
 Cópia (fork) do [VoiceStudio](https://github.com/debpalash/VoiceStudio), mantida por [@ojosuedoroi](https://github.com/ojosuedoroi), para clonagem de voz, narração e dublagem de vídeo **100% local**, no próprio computador, sem conta e sem mensalidade.
 
